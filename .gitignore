@@ -1,0 +1,16 @@
+# Theos build artifacts
+.theos/
+packages/
+obj/
+*.deb
+*.dylib
+
+# Local / personal tooling (kept on disk, not published)
+tools/build_on_vm.sh
+control.as-arch-bak
+
+# Junk
+.DS_Store
+._*
+Thumbs.db
+*.log

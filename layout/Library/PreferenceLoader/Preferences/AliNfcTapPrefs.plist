@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>entry</key>
+	<dict>
+		<key>bundle</key>
+		<string>AliNfcTapPrefs</string>
+		<key>cell</key>
+		<string>PSLinkCell</string>
+		<key>class</key>
+		<string>ANRootListController</string>
+		<key>defaults</key>
+		<string>com.gna1j.alincftap</string>
+		<key>detail</key>
+		<string>ANRootListController</string>
+		<key>icon</key>
+		<string>AlipayIcon.png</string>
+		<key>isController</key>
+		<true/>
+		<key>label</key>
+		<string>AliNfcTap</string>
+	</dict>
+</dict>
+</plist>
